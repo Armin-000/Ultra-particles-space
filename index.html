@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ultra Particles Space</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fullscreen 3D scene -->
+  <div id="scene-container"></div>
+
+  <!-- Modern floating control panel -->
+  <div class="control-panel">
+    <div class="cp-left">
+      <div class="cp-logo">Particles<span>Space</span></div>
+      <p class="cp-subtitle">Select a shape — particles will instantly rearrange.</p>
+    </div>
+    <div class="cp-buttons">
+      <button class="shape-btn active" data-shape="sphere">Sphere</button>
+      <button class="shape-btn" data-shape="cube">Cube</button>
+      <button class="shape-btn" data-shape="torus">Torus</button>
+      <button class="shape-btn" data-shape="spiral">Spiral</button>
+    </div>
+  </div>
+
+  <div class="mobile-hint">
+    Rotate: drag with finger &bull; Zoom: pinch to scale
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

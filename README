@@ -1,0 +1,58 @@
+# Ultra Particles Space
+
+Ultra Particles Space is an interactive Three.js project that displays a dense particle system capable of transforming into multiple shapes in real time. The project includes a modern user interface, dynamic animation transitions, mobile touch support, and a custom-designed space background.
+
+## Features
+
+- Over 45,000 animated particles
+- Four particle shapes: Sphere, Cube, Torus, and Spiral
+- Smooth transformation between shapes
+- Background stars and nebula effects
+- Fully responsive controls
+- Mouse and touch interaction for rotation and zoom
+- Modern floating control panel
+- Transparent WebGL canvas allowing CSS-based space background
+
+## Technologies Used
+
+- Three.js (module build)
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+## Controls
+
+Desktop:
+- Left mouse drag: rotate view
+- Mouse wheel: zoom in/out
+
+Mobile:
+- Touch drag: rotate view
+- Pinch gesture: zoom in/out
+
+## Project Structure
+
+- index.html  
+  Main HTML structure, UI controls, and Three.js container.
+
+- style.css  
+  Stylesheet that includes the space background, UI layout, and button designs.
+
+- main.js  
+  JavaScript logic for particle generation, animation, shape transitions, and camera controls.
+
+- LICENSE  
+  Custom license restricting commercial use.
+
+## Installation
+
+1. Download or clone the project.
+2. Place all files in the same directory.
+3. Open index.html in a modern browser (Chrome or Edge recommended).
+
+No server is required because the project uses ES modules directly from a CDN.
+
+## License
+
+This project is released under a Custom Non-Commercial License.
+Commercial use, resale, or inclusion in paid products or services is strictly prohibited.
